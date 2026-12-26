@@ -3,3 +3,6 @@
 __pycache__/
 *.py[cod]
 .streamlit/secrets.toml
+data/*.tmp.*
+test_*.py
+inspect_rbi.py
